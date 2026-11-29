@@ -16,3 +16,7 @@ mvn test
 ```
 
 推送代码到 `main` 后，GitHub Actions 会自动运行全部单元测试。
+
+## Jenkins CI
+
+`dev` 分支用于 Jenkins 定时轮询构建。Jenkins 每 3 分钟检查一次仓库，依次执行 Maven 校验和测试；构建成功后由 GitHub CLI 自动创建指向 `main` 的 Pull Request。
