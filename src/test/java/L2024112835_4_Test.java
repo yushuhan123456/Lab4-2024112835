@@ -37,7 +37,7 @@ public class L2024112835_4_Test {
      */
     @Test
     public void testTwoElements() {
-        assertEquals(8, new Solution4().maximumGap(
+        assertEquals(9, new Solution4().maximumGap(
             new int[]{1, 10}
         ));
     }
